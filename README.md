@@ -32,5 +32,10 @@ conexao-atores-grafos/
 ├── grafos.py            # Construção do grafo e implementação do algoritmo BFS
 ├── interface.py         # Interface gráfica do usuário (CustomTkinter)
 └── latest_movies.json   # Dataset com informações de filmes e elencos
+```
+---
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/6a781841-3b9e-4480-855a-78bd6870c664" />
+🎓 Contexto Acadêmico
+Projeto desenvolvido na disciplina de Teoria dos Grafos / Estruturas de Dados do curso de Ciência da Computação (UNESC), com foco na aplicação prática de algoritmos de busca em redes reais.
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/085d5e02-b33d-4139-a8f4-9db7d3362836" />
