@@ -35,6 +35,37 @@ conexao-atores-grafos/
 ```
 ---
 
+---
+
+## 💻 Como Executar Localmente
+
+### Pré-requisitos
+- **Python 3** instalado na máquina.
+
+### Passo a passo
+
+1. **Clone o repositório:**
+   ```bash
+   git clone [https://github.com/bialboo/conexao-atores-grafos.git](https://github.com/bialboo/conexao-atores-grafos.git)
+   ```
+
+2. **Acesse a pasta do projeto:**
+   ```bash
+   cd conexao-atores-grafos
+   ```
+
+3. **Instale a biblioteca da interface gráfica:**
+   ```bash
+   pip install customtkinter
+   ```
+
+4. **Execute a aplicação:**
+   ```bash
+   python main.py
+   ```
+
+---
+
 🎓 Contexto Acadêmico
 
 Projeto desenvolvido na disciplina de Teoria dos Grafos / Estruturas de Dados do curso de Ciência da Computação (UNESC), com foco na aplicação prática de algoritmos de busca em redes reais.
